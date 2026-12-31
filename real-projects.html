@@ -1,144 +1,56 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Real-World Projects | Trang Le</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Analytics Projects | Trang Thi Van Le</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <main class="project-page">
-        <div class="project-page-inner">
-
-            <a class="back-home" href="index.html#projects">
-                ← Back to Portfolio
-            </a>
-
-            <header class="project-page-header">
-                <p class="portfolio-eyebrow">
-                    PRACTICAL APPLICATIONS ───
-                </p>
-
-                <h1>Real-World Projects</h1>
-
-                <p>
-                    Applying data analytics to business
-                    operations, sales performance,
-                    merchandising, and supply chain challenges.
-                </p>
-            </header>
-
-            <div class="project-list">
-
-                <!-- COMPLETED PROJECT -->
-                <article class="project-entry">
-
-                    <p class="project-label">
-                        SQL · PYTHON · PANDAS · MATPLOTLIB
-                    </p>
-
-                    <h2>Retail Sales &amp; Inventory Analysis</h2>
-
-                    <p>
-                        Analyzed retail sales, monthly revenue,
-                        product performance, and inventory levels
-                        using SQL and Python. Developed visual
-                        reports to identify sales trends,
-                        top-selling products, and inventory
-                        replenishment needs.
-                    </p>
-
-                    <p>
-                        <strong>Key analyses:</strong>
-                        Monthly Sales, Sales by Category,
-                        Top-Selling Products, and
-                        Inventory Stock vs Reorder Level.
-                    </p>
-
-                    <span class="project-status">
-                        Completed Project
-                    </span>
-
-                    <!-- LINK TO FULL ANALYSIS -->
-                    <p>
-                        <a href="retail-sales-inventory.html">
-                            View Full Analysis →
-                        </a>
-                    </p>
-
-                    <!-- LINK TO GITHUB -->
-                    <p>
-                        <a
-                            href="https://github.com/trangle0000/retail-sales-inventory"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                            View Project on GitHub →
-                        </a>
-                    </p>
-
-                </article>
-
-                <!-- PLANNED PROJECT -->
-                <article class="project-entry">
-
-                    <p class="project-label">SQL · POWER BI</p>
-
-                    <h2>Sales Performance Dashboard</h2>
-
-                    <p>
-                        Planned analysis of sales trends,
-                        product performance, revenue,
-                        and business KPIs.
-                    </p>
-
-                    <span class="project-status">
-                        Planned Project
-                    </span>
-
-                </article>
-
-                <!-- PLANNED PROJECT -->
-                <article class="project-entry">
-
-                    <p class="project-label">PYTHON · SQL</p>
-
-                    <h2>Supply Chain Analytics</h2>
-
-                    <p>
-                        Planned analysis of delivery performance,
-                        lead times, and operational efficiency.
-                    </p>
-
-                    <span class="project-status">
-                        Planned Project
-                    </span>
-
-                </article>
-
-                <!-- PLANNED PROJECT -->
-                <article class="project-entry">
-
-                    <p class="project-label">BUSINESS ANALYTICS</p>
-
-                    <h2>Merchandising KPI Analysis</h2>
-
-                    <p>
-                        Planned analysis of costing,
-                        production efficiency, and
-                        merchandising performance metrics.
-                    </p>
-
-                    <span class="project-status">
-                        Planned Project
-                    </span>
-
-                </article>
-
-            </div>
+  <main class="project-page">
+    <div class="project-page-inner">
+      <a class="back-home" href="index.html#projects">← Back to portfolio</a>
+      <header class="project-page-header">
+        <h1>Data Analytics Projects</h1>
+        <p>Practical projects applying data analytics to retail, merchandising and supply chain questions using sample datasets.</p>
+      </header>
+      <section class="project-group">
+        <h2>Featured project</h2>
+        <article class="project-entry featured-analysis">
+          <div class="analysis-image">
+            <img src="retail-sales-inventory/charts/monthly_sales.png" alt="Monthly sales chart from the sample retail data project">
+          </div>
+          <div>
+            <p class="project-label">ORACLE SQL · PYTHON · PANDAS · MATPLOTLIB</p>
+            <h2>Retail Sales &amp; Inventory Analysis</h2>
+            <p>Analyzed sample retail sales, monthly revenue, category and product performance, and inventory levels. Created queries and visual reports to explore sales patterns, best-selling products and stock replenishment needs.</p>
+            <p><strong>Key analyses:</strong> monthly sales, sales by category, top-selling products and inventory stock vs. reorder level.</p>
+            <p><a class="button primary" href="retail-sales-inventory.html">View full analysis →</a></p>
+            <a class="plain-link" href="https://github.com/trangle0000/retail-sales-inventory" target="_blank" rel="noopener noreferrer">Source code on GitHub ↗</a>
+          </div>
+        </article>
+      </section>
+      <section class="project-group">
+        <h2>Related academic work</h2>
+        <div class="project-list">
+          <article class="project-entry">
+            <p class="project-label">R · DATA QUALITY · STATISTICS</p>
+            <h2>Missing Data Analysis</h2>
+            <p>Explored missing data patterns and methods to improve the reliability of analyses based on incomplete datasets.</p>
+            <a class="plain-link" href="academic-projects.html#missing-data">View academic summary →</a>
+          </article>
         </div>
-    </main>
+      </section>
+      <section class="project-group">
+        <h2>Planned projects</h2>
+        <p>Topics I would like to explore next. These projects are not yet completed.</p>
+        <ul class="planned-list">
+          <li><strong>Sales Performance Dashboard</strong> — SQL and Power BI reporting</li>
+          <li><strong>Supply Chain Analytics</strong> — delivery performance, lead times and efficiency</li>
+          <li><strong>Merchandising KPI Analysis</strong> — costing and production performance</li>
+        </ul>
+      </section>
+    </div>
+  </main>
 </body>
 </html>
