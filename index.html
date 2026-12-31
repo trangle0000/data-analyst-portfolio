@@ -3,30 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Trang Thi Van Le — Data Analytics and Data Science portfolio. SQL, Python, statistical learning, retail analytics and process intelligence.">
+  <meta name="description" content="Trang Thi Van Le — Data Analytics and Data Science portfolio. Retail, supply chain, SQL, Python, statistical learning and process intelligence.">
   <title>Trang Thi Van Le | Data Analytics &amp; Data Science</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="portfolio-home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="navbar">
-    <a href="#home" class="logo">Trang Thi Van Le<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="nav-inner">
+      <a href="#home" class="logo">Trang Le<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
-  <main>
+  <main id="main">
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow">DATA ANALYTICS &amp; DATA SCIENCE</p>
-        <h1>Hi, I'm <span>Trang.</span></h1>
+        <p class="eyebrow">Data Analytics &amp; Data Science</p>
+        <h1>Hello, I'm Trang.</h1>
         <h2>Connecting business experience with data-driven solutions.</h2>
         <p class="intro">After nearly eight years in international retail merchandising, I am building a career in data. I am completing an MSc in Advanced Analytics – Big Data at SGH Warsaw School of Economics, applying SQL, Python, statistics and machine learning to business questions.</p>
         <p class="hero-location">Warsaw, Poland · Open to junior and graduate data roles</p>
         <div class="hero-buttons">
-          <a href="#projects" class="button primary">Explore my projects <span aria-hidden="true">→</span></a>
+          <a href="#projects" class="button primary">View projects <span aria-hidden="true">→</span></a>
           <a href="#contact" class="button outline">Contact me</a>
         </div>
         <div class="social-links">
@@ -35,36 +40,27 @@
         </div>
       </div>
       <div class="hero-photo">
-        <div class="photo-placeholder">
-          <img src="profile.png" alt="Portrait of Trang Thi Van Le" class="profile-image">
-        </div>
+        <img src="profile.png" alt="Portrait of Trang Thi Van Le" class="profile-image" width="1254" height="1254">
       </div>
     </section>
 
     <section class="about section" id="about">
-      <div class="section-inner">
-        <h2>About me</h2>
-        <div class="about-layout">
-          <div>
-            <p>I began my career in merchandising in Vietnam, where I worked with product costing, purchase orders, production schedules, shipment monitoring and operational reporting in international retail supply chains.</p>
-            <p>My master's studies have helped me build technical foundations in data analysis, relational databases, statistical learning and process mining. I enjoy turning business questions into structured analyses and explaining findings in a practical way.</p>
-            <p>I am looking for an opportunity to contribute my business perspective, learn from experienced colleagues and grow as a data professional.</p>
-          </div>
-          <div class="about-container">
-            <article class="about-card">
-              <h3>Education</h3>
-              <p><strong>MSc, Advanced Analytics – Big Data</strong></p>
-              <p>SGH Warsaw School of Economics<br>2024 – Present · Degree in progress</p>
-              <p><strong>Bachelor's, International Business</strong></p>
-              <p>University of Economics Ho Chi Minh City</p>
-            </article>
-            <article class="about-card">
-              <h3>Professional experience</h3>
-              <p><strong>Merchandising &amp; Business Operations</strong></p>
-              <p>NOBLAND International Co., Ltd.<br>November 2016 – August 2024</p>
-              <p>Retail, supplier coordination, costing and order execution</p>
-            </article>
-          </div>
+      <div class="section-inner about-layout">
+        <div>
+          <h2>About me</h2>
+          <p class="section-subtitle">From merchandising to data analytics and data science.</p>
+          <p>I began my career in merchandising in Vietnam, working with product costing, purchase orders, production schedules, shipment monitoring and operational reporting in international retail supply chains.</p>
+          <p>My master's studies have helped me build technical foundations in data analysis, relational databases, statistical learning and process mining. I enjoy turning business questions into structured analyses and explaining findings in a practical way. I am eager to learn from experienced colleagues and grow as a data professional.</p>
+        </div>
+        <div class="about-facts">
+          <article class="about-card">
+            <h3>Nearly 8 years</h3>
+            <p>Professional experience in international retail merchandising</p>
+          </article>
+          <article class="about-card">
+            <h3>MSc Big Data</h3>
+            <p>Advanced Analytics – Big Data, SGH Warsaw School of Economics · In progress</p>
+          </article>
         </div>
       </div>
     </section>
@@ -72,13 +68,13 @@
     <section class="portfolio-section" id="projects">
       <div class="section-inner">
         <div class="portfolio-heading">
-          <h2>Selected projects &amp; research</h2>
-          <p>Practical projects using sample business data, university coursework and master's research.</p>
+          <h2>Selected projects</h2>
+          <p>Practical projects using sample business data and academic work from my master's studies.</p>
         </div>
-        <div class="portfolio-grid project-tracks">
+        <div class="project-tracks">
           <article class="track-card">
             <div class="track-visual chart-visual">
-              <img src="retail-sales-inventory/charts/monthly_sales.png" alt="Monthly sales chart from the retail analytics project" loading="lazy">
+              <img src="retail-sales-inventory/charts/monthly_sales.png" alt="Monthly sales chart from the sample retail analytics project" loading="lazy">
             </div>
             <div class="track-content">
               <h3>Data Analytics</h3>
@@ -86,21 +82,26 @@
               <p>Business reporting, data quality, visualization and insights into sales and inventory.</p>
               <ul class="track-links">
                 <li><a href="retail-sales-inventory.html">Retail Sales &amp; Inventory Analysis <span aria-hidden="true">↗</span></a></li>
-                <li><a href="academic-projects.html#missing-data">Missing Data Analysis (R) <span aria-hidden="true">↗</span></a></li>
+                <li><a href="academic-projects.html#database-design">Retail Database Design &amp; Management <span aria-hidden="true">↗</span></a></li>
+                <li><a href="academic-projects.html#missing-data">Missing Data Analysis <span aria-hidden="true">↗</span></a></li>
+                <li><a href="order-processing-bpmn.html">Order Processing &amp; Fulfillment <span aria-hidden="true">↗</span></a></li>
               </ul>
               <a class="track-action" href="real-projects.html">Explore data analytics →</a>
             </div>
           </article>
-
           <article class="track-card">
             <div class="track-visual method-visual">
               <div class="method-flow" aria-label="Data preparation, modeling and evaluation">
-                <span>Prepare data</span><span class="method-arrow" aria-hidden="true">↓</span><span>Build models</span><span class="method-arrow" aria-hidden="true">↓</span><span>Evaluate results</span>
+                <span>Prepare data</span>
+                <span class="method-arrow" aria-hidden="true">↓</span>
+                <span>Build models</span>
+                <span class="method-arrow" aria-hidden="true">↓</span>
+                <span>Evaluate results</span>
               </div>
             </div>
             <div class="track-content">
               <h3>Data Science</h3>
-              <p class="track-tools">Python · R · Statistical learning</p>
+              <p class="track-tools">Python · R · SAS · Statistical learning</p>
               <p>Academic projects exploring machine learning, statistics, segmentation and forecasting.</p>
               <ul class="track-links">
                 <li><a href="academic-projects.html#insurance-segmentation">Insurance Customer Segmentation <span aria-hidden="true">↗</span></a></li>
@@ -110,46 +111,57 @@
               <a class="track-action" href="academic-projects.html#data-science">Explore data science →</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="track-card">
-            <div class="track-visual method-visual process-visual">
-              <div class="method-flow" aria-label="Business process analysis workflow">
-                <span>Order</span><span class="method-arrow" aria-hidden="true">↓</span><span>Production</span><span class="method-arrow" aria-hidden="true">↓</span><span>Fulfillment</span>
-              </div>
-            </div>
-            <div class="track-content">
-              <h3>Business &amp; Process Analytics</h3>
-              <p class="track-tools">BPMN · Python · PM4Py</p>
-              <p>Understanding how business processes operate and where data can support improvement.</p>
-              <ul class="track-links">
-                <li><a href="order-processing-bpmn.html">Order Processing &amp; Fulfillment <span aria-hidden="true">↗</span></a></li>
-                <li><a href="master-thesis.html">Master's Thesis: Process Intelligence with Python <span aria-hidden="true">↗</span></a></li>
-              </ul>
-              <a class="track-action" href="academic-projects.html#business-process">Explore process analytics →</a>
-            </div>
-          </article>
+    <section class="research section" id="research">
+      <div class="section-inner research-layout">
+        <div>
+          <p class="eyebrow">Master's research</p>
+          <h2>Process Intelligence with Python Language</h2>
+          <p>Exploring Python-based process mining through event data, with a focus on understanding procurement process behavior, rework and operational performance.</p>
+          <p class="research-tools">Python · PM4Py · Process Mining · Procurement Analytics</p>
+          <a href="master-thesis.html" class="button research-button">View research overview →</a>
+        </div>
+        <div class="research-flow" aria-label="Research workflow">
+          <div class="flow-step">Event data</div><span aria-hidden="true">↓</span>
+          <div class="flow-step">Process discovery</div><span aria-hidden="true">↓</span>
+          <div class="flow-step">Performance analysis</div><span aria-hidden="true">↓</span>
+          <div class="flow-step">Business insights</div>
         </div>
       </div>
     </section>
 
     <section class="skills section" id="skills">
       <div class="section-inner">
-        <h2>Skills &amp; tools</h2>
-        <p class="section-intro">Technical skills developed through academic and personal projects, supported by practical business experience.</p>
+        <h2>Technical skills</h2>
+        <p class="section-intro">Technical foundations developed through academic and personal projects, supported by practical business experience.</p>
         <div class="skills-container">
-          <article class="skill-card"><h3>Data analysis &amp; reporting</h3><p>Excel, Power BI, data cleaning, exploratory data analysis, visualization and operational reporting.</p></article>
-          <article class="skill-card"><h3>Programming &amp; databases</h3><p>Python, pandas, SQL, Oracle SQL, PL/SQL, relational databases and Git.</p></article>
-          <article class="skill-card"><h3>Statistics &amp; machine learning</h3><p>R, SAS, scikit-learn, classification, regression, clustering and model evaluation.</p></article>
-          <article class="skill-card"><h3>Process intelligence</h3><p>PM4Py, event logs, process discovery, conformance checking and performance analysis.</p></article>
-          <article class="skill-card"><h3>Business analysis</h3><p>Requirements documentation, BPMN, process mapping and conceptual data modeling.</p></article>
-          <article class="skill-card"><h3>Retail &amp; supply chain</h3><p>Product costing, purchase order management, production schedules, inventory information and supplier coordination.</p></article>
+          <article class="skill-card"><h3>Programming &amp; databases</h3><ul class="skill-tags"><li>Python</li><li>SQL</li><li>Oracle SQL</li><li>PL/SQL</li><li>R</li></ul></article>
+          <article class="skill-card"><h3>Analytics &amp; visualization</h3><ul class="skill-tags"><li>Excel</li><li>Power BI</li><li>pandas</li><li>Matplotlib</li><li>Data cleaning</li></ul></article>
+          <article class="skill-card"><h3>Statistics &amp; machine learning</h3><ul class="skill-tags"><li>R</li><li>SAS</li><li>scikit-learn</li><li>Regression</li><li>Clustering</li><li>Model evaluation</li></ul></article>
+          <article class="skill-card"><h3>Process &amp; business analysis</h3><ul class="skill-tags"><li>PM4Py</li><li>Process mining</li><li>BPMN</li><li>ERD</li><li>Process mapping</li></ul></article>
+          <article class="skill-card"><h3>Development tools</h3><ul class="skill-tags"><li>Git</li><li>GitHub</li><li>Jupyter Notebook</li><li>VS Code</li></ul></article>
+          <article class="skill-card"><h3>Domain knowledge</h3><ul class="skill-tags"><li>Retail</li><li>Merchandising</li><li>Supply chain</li><li>Product costing</li><li>Order management</li></ul></article>
         </div>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="section-inner experience-layout">
+        <h2>Experience &amp; education</h2>
+        <ol class="timeline">
+          <li><p class="timeline-date">Oct 2024 – Present</p><h3>SGH Warsaw School of Economics</h3><p>MSc in Advanced Analytics – Big Data · Degree in progress</p></li>
+          <li><p class="timeline-date">Nov 2016 – Aug 2024</p><h3>NOBLAND International Co., Ltd.</h3><p>Merchandiser / Merchandiser Assistant · Ho Chi Minh City, Vietnam</p><p>Product costing, operational reporting, supplier coordination and order execution for international retail.</p></li>
+          <li><p class="timeline-date">2011 – 2016</p><h3>University of Economics Ho Chi Minh City</h3><p>Bachelor's degree in International Business</p></li>
+        </ol>
       </div>
     </section>
 
     <section class="contact section" id="contact">
       <div class="section-inner">
-        <h2>Let's connect</h2>
+        <h2>Let's connect.</h2>
         <p>I'm interested in junior and graduate opportunities in Data Analytics, Business Intelligence, Data Science and supply chain analytics.</p>
         <p>Based in Warsaw, Poland.</p>
         <div class="social-links">
