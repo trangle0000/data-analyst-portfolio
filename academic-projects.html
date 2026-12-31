@@ -1,89 +1,68 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Academic Projects | Trang Le</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Projects | Trang Thi Van Le</title>
+  <meta name="description" content="Academic projects in data science, statistical learning and business process modeling at SGH Warsaw School of Economics.">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <main class="project-page">
-        <div class="project-page-inner">
-
-            <a class="back-home" href="index.html#projects">
-                ← Back to Portfolio
-            </a>
-
-            <header class="project-page-header">
-                <p class="portfolio-eyebrow">
-                    UNIVERSITY COURSEWORK ───
-                </p>
-
-                <h1>Academic Projects</h1>
-
-                <p>
-                    Selected coursework and analytical
-                    projects from my master's studies
-                    at SGH Warsaw School of Economics.
-                </p>
-            </header>
-
-            <div class="project-list">
-
-<!-- Business Analysis Project -->
-<article class="project-entry">
-
-    <p class="project-label">
-        BPMN · ERD · BUSINESS ANALYSIS
-    </p>
-
-    <h2>Order Processing and Fulfillment Process</h2>
-
-    <p>
-        An end-to-end business process modelling project
-        covering requirements specification, workflow mapping,
-        business rules, process documentation, and conceptual
-        data modelling.
-    </p>
-
-    <a href="order-processing-bpmn.html"
-       class="button primary">
-        View Project →
-    </a>
-
-</article>
-
-
-                <article class="project-entry">
-                    <p class="project-label">R · MICE · GGPLOT2</p>
-                    <h2>Missing Data Analysis</h2>
-                    <p>
-                        Exploring missing data patterns
-                        and multiple imputation methods
-                        using R.
-                    </p>
-                    <span class="project-status">
-                        Documentation in Progress
-                    </span>
-                </article>
-
-                <article class="project-entry">
-                    <p class="project-label">TIME SERIES</p>
-                    <h2>Bitcoin Price Forecasting</h2>
-                    <p>
-                        Exploring historical Bitcoin
-                        price data and forecasting methods.
-                    </p>
-                    <span class="project-status">
-                        Documentation in Progress
-                    </span>
-                </article>
-
-            </div>
+  <main class="project-page">
+    <div class="project-page-inner">
+      <a class="back-home" href="index.html#projects">← Back to portfolio</a>
+      <header class="project-page-header">
+        <h1>Academic Projects</h1>
+        <p>Selected projects from my master's studies at SGH Warsaw School of Economics. These are academic exercises, not professional client engagements.</p>
+      </header>
+      <section class="project-group" id="data-science">
+        <h2>Data Science &amp; Statistical Analysis</h2>
+        <p>Exploring predictive and descriptive methods for structured data.</p>
+        <div class="project-list">
+          <article class="project-entry" id="insurance-segmentation">
+            <p class="project-label">PYTHON · PCA · K-MEANS</p>
+            <h2>Insurance Customer Segmentation</h2>
+            <p>Explored patterns in insurance data by preparing features, applying principal component analysis and clustering customers using k-means. Compared clustering solutions using evaluation methods.</p>
+            <span class="project-status">Academic project · Summary</span>
+          </article>
+          <article class="project-entry" id="credit-risk">
+            <p class="project-label">SAS · LOGISTIC REGRESSION</p>
+            <h2>Credit Risk Modeling</h2>
+            <p>Developed academic credit scoring models and explored data preprocessing, logistic regression and model validation to understand predictive modeling for credit risk assessment.</p>
+            <span class="project-status">Academic project · Summary</span>
+          </article>
+          <article class="project-entry" id="missing-data">
+            <p class="project-label">R · MICE · GGPLOT2</p>
+            <h2>Missing Data Analysis</h2>
+            <p>Investigated missing data patterns and multiple imputation techniques using R. Compared different approaches to handling incomplete data and explored their effects on analysis.</p>
+            <span class="project-status">Academic project · Documentation in progress</span>
+          </article>
+          <article class="project-entry" id="forecasting">
+            <p class="project-label">PYTHON · TIME SERIES</p>
+            <h2>Bitcoin Price Forecasting</h2>
+            <p>Exploring historical Bitcoin price data and time-series forecasting methods as part of my data science coursework.</p>
+            <span class="project-status">Documentation in progress</span>
+          </article>
         </div>
-    </main>
+      </section>
+      <section class="project-group" id="business-process">
+        <h2>Business &amp; Process Analytics</h2>
+        <div class="project-list">
+          <article class="project-entry">
+            <p class="project-label">BPMN · ERD · BUSINESS ANALYSIS</p>
+            <h2>Order Processing and Fulfillment Process</h2>
+            <p>An end-to-end business process modeling project covering requirements specification, workflow mapping, business rules, process documentation and conceptual data modeling.</p>
+            <a class="button primary" href="order-processing-bpmn.html">View project →</a>
+          </article>
+          <article class="project-entry">
+            <p class="project-label">PYTHON · PM4PY · PROCESS MINING</p>
+            <h2>Process Intelligence with Python Language</h2>
+            <p>A high-level overview of my master's research on process discovery, conformance checking and performance analysis using event data.</p>
+            <a class="button primary" href="master-thesis.html">View research overview →</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
 </body>
 </html>
